@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Student Management System</title>
+
+    <style>
+      body {
+        font-family: Arial;
+        margin: 0;
+        background-color: #f2f2f2;
+      }
+
+      nav {
+        background-color: #222;
+        padding: 18px;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+      }
+
+      nav a:hover {
+        color: yellow;
+      }
+
+      .container {
+        width: 80%;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        min-height: 300px;
+      }
+
+      input,
+      button {
+        padding: 10px;
+        margin: 10px;
+      }
+
+      button {
+        background-color: blue;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+
+      section {
+        display: none;
+      }
+
+      section:target {
+        display: block;
+      }
+
+      body:not(:has(section:target)) #home {
+        display: block;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#register">Register</a>
+      <a href="#login">Login</a>
+      <a href="#students">Students</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <section id="home">
+      <div class="container">
+        <h1>Welcome to Student Management System</h1>
+        <p>Manage student information easily.</p>
+        <p>This website helps students and colleges manage records.</p>
+      </div>
+    </section>
+
+    <section id="register">
+      <div class="container">
+        <h1>Student Registration</h1>
+
+        <form>
+          <input type="text" placeholder="Full Name" required /><br />
+          <input type="email" placeholder="Email" required /><br />
+          <input type="tel" placeholder="Phone Number" /><br />
+          <input type="text" placeholder="Course" /><br />
+          <input type="password" placeholder="Password" required /><br />
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="login">
+      <div class="container">
+        <h1>Student Login</h1>
+
+        <form>
+          <input type="email" placeholder="Enter Email" required /><br />
+          <input type="password" placeholder="Enter Password" required /><br />
+          <button type="submit">Login</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="students">
+      <div class="container">
+        <h1>Student Details</h1>
+
+        <table border="1" cellpadding="10">
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Course</th>
+          </tr>
+
+          <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>Java</td>
+          </tr>
+
+          <tr>
+            <td>102</td>
+            <td>Priya</td>
+            <td>Python</td>
+          </tr>
+
+          <tr>
+            <td>103</td>
+            <td>Arun</td>
+            <td>HTML</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h1>About Us</h1>
+
+        <p>
+          Student Management System is a simple website designed to manage
+          student details.
+        </p>
+
+        <h2>Our Features</h2>
+
+        <ul>
+          <li>Student Registration</li>
+          <li>Student Login</li>
+          <li>Student Details</li>
+          <li>Easy Navigation</li>
+        </ul>
+      </div>
+    </section>
+  </body>
+</html>
